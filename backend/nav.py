@@ -45,7 +45,7 @@ def clean_data(data):
 #calculate distance
 def find_distance(coords):
 
-    radius = 5939
+    radius = 3859.8
 
     coord_rad = np.radians(coords)
 
@@ -95,7 +95,7 @@ def find_bearing(heading):
 
         if h < 0 or h > 360:
             result = "ERROR: INVALID HEADING"
-        elif h in [0, 90, 180, 360]:
+        elif h in [0, 90, 180, 270,360]:
             result = cardinals[h]
         else:
             if h < 90 or h > 270:
